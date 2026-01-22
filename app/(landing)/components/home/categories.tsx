@@ -9,23 +9,23 @@ const categorylist = [
     },
      {
         name: "Tennis",
-        imgUrl: "category-Tennis.png",
+        imgUrl: "category-tennis.png",
     },
      {
         name: "Basketball",
-        imgUrl: "category-Basketball.png",
+        imgUrl: "category-basketball.png",
     },
      {
         name: "Football",
-        imgUrl: "category-Football.png",
+        imgUrl: "category-football.png",
     },
      {
         name: "Badminton",
-        imgUrl: "category-Badminton.png",
+        imgUrl: "category-badminton.png",
     },
     {
         name: "Swimming",
-        imgUrl: "category-Swimming.png",
+        imgUrl: "category-swimming.png",
     },
 ]
 
